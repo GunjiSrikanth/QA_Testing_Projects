@@ -1,0 +1,14 @@
+# Manual Test Scenarios - Automobile Insurance Quote
+
+## Test Case: Valid Vehicle Info
+- Step 1: Navigate to quote page
+- Step 2: Enter vehicle make: Toyota
+- Step 3: Enter model: Camry
+- Step 4: Enter year: 2020
+- Step 5: Click next
+- Expected: Move to personal details page
+
+## Test Case: Missing Mandatory Fields
+- Step 1: Leave fields blank
+- Step 2: Click next
+- Expected: Show validation error for required fields
